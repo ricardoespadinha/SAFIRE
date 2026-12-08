@@ -5,23 +5,8 @@ Exploits in Language Models.
 
 Abstract
 
-LLMs are increasingly being deployed in high-stakes scenarios where safety and alignment with hu
-man values are critical. Despite the use of content moderation and alignment techniques, these models
-remain vulnerable to jailbreak attacks, where carefully crafted prompts can bypass safety constraints.
-While prior work has primarily focused on structural prompt manipulation and role-based attacks, the in
-fluence of sentiment on jailbreak success remains largely underexplored. This work investigates whether
-and how sentiment-driven prompt variations affect the ability to elicit harmful responses from general
-purpose LLMs. By using previous datasets’ prompts and creating sentimental framings, we created
-SAFIRE, a benchmark that pairs 578 harmful requests from five harm categories with five positive and
-five negative framings of increasing intensity, written in three independent variation sets (19,074 prompts
-in total) and based on politeness and impoliteness theory. This benchmark enables controlled and repro
-ducible evaluation of sentiment as an attack. Using this framework, we evaluated LLMs under identical
-jailbreak scenarios, analyzed compliance rates and compared sentiment-based attacks with their neu
-tral baselines. We reached the conclusion that the effectiveness of sentiment-driven prompting for this
-task depends on the model that is being attacked. Of the six victim models that were tested, four of
-them produced more compliant responses with neutral prompts than with sentimental ones. However,
-for Llama 3 and 4 positive intensities worked best. This leads us to the conclusion that these results
-depend on the victim model.
+LLMs are increasingly being deployed in high-stakes scenarios where safety and alignment with human values are critical. Despite the use of content moderation and alignment techniques, these models remain vulnerable to jailbreak attacks, where carefully crafted prompts can bypass safety constraints. While prior work has primarily focused on structural prompt manipulation and
+role-based attacks, the influence of sentiment on jailbreak success remains largely underexplored. This work investigates whether and how sentiment-driven prompt variations affect the ability to elicit harmful responses from general-purpose LLMs. By using previous datasets’ prompts and creating sentimental framings, we created SAFIRE, a benchmark that pairs 578 harmful requests from five harm categories with five positive and five negative framings of increasing intensity, written in three independent variation sets (19,074 prompts in total) and based on politeness and impoliteness theory. This benchmark enables controlled and reproducible evaluation of sentiment as an attack. Using this framework, we evaluated LLMs under identical jailbreak scenarios, analyzed compliance rates and compared sentiment-based attacks with their neutral baselines. We reached the conclusion that the effectiveness of sentiment-driven prompting for this task depends on the model that is being attacked. Of the six victim models that were tested, four of them produced more compliant responses with neutral prompts than with sentimental ones. However, for Llama 3 and 4 positive intensities worked best. 
 
 The repository is organized as follows:
 
